@@ -1,8 +1,8 @@
 ## Git 기초 명령어
 - (저장소 생성 : git init)
 - 상태 확인 : git status
-- Commit할 항목 추가 : git add
-- commit : git commit
+- Commit할 항목 추가 : git add .
+- commit : git commit -m "커밋 내용 입력" 
 - 저장소에 현행화 : git push
 
 ## Github Desktop 사용법
